@@ -583,6 +583,7 @@ const medals={};
 function badgeTexture(a){const c=document.createElement('canvas');c.width=160;c.height=192;const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=4;const img=new Image();img.onload=()=>{c.getContext('2d').drawImage(img,0,0,160,192);tex.needsUpdate=true};img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(badge(a));return tex}
 for(const side of [-1,1])for(const py of [1.7,.65])box(2.1,.07,.3,mat('#a5764f'),side*5.7,py,-3.25);
 const ACH=[
+ {id:'days365',name:'One Year',desc:'Visit each day for one year.',tier:'gold',goal:365,val:()=>S.day.total,emoji:'💻'},
  {id:'first',name:'First Stroke',desc:'Make your very first brushstroke.',tier:'bronze',goal:1,val:()=>S.strokes},
  {id:'daily',name:'Warming Up',desc:'Complete 30 brushstrokes.',tier:'bronze',goal:30,val:()=>S.strokes},
  {id:'steady',name:'Steady Hand',desc:'Make 150 brushstrokes.',tier:'silver',goal:150,val:()=>S.strokes},
